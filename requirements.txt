@@ -1,0 +1,18 @@
+# Core STT & audio processing (Backend/stt.py)
+av==18.1.1
+faster-whisper==1.2.1
+numpy==2.4.6
+
+# Local debug push-to-talk mode (Backend/stt.py -> run_debug_mode)
+keyboard==0.13.5
+sounddevice==0.5.6
+
+# STT HTTP microservice (Backend/stt_server.py)
+fastapi==0.168.3
+uvicorn==0.58.0
+
+# CUDA 12 DLLs loaded by configure_cuda_dlls() in Backend/stt.py
+# (not automatically installed by faster-whisper / ctranslate2)
+nvidia-cublas-cu12==12.9.2.10
+nvidia-cuda-nvrtc-cu12==12.9.86
+nvidia-cudnn-cu12==9.29.0.40
